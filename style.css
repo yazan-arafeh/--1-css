@@ -41,5 +41,78 @@ a{
 
     @media screen and (max-width: 650px) {
   .list  {
+    display: none;}
+
+    .menu {
+    display: block;
+    padding: 5px;
+  }
+}
+
+
+
+
+    
+.Featured {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-top: 200px;
+    align-items: center;
+}
+
+.Featured h1 {
+    font-size: 32px;
+}
+
+.Featured a {
+    font-size: 16px;
+}
+
+
+ .contener .products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-top: 48px;
+    background-color: #EEEEEE;
+
+}
+
+
+.products img {
+    border-radius: 8px;
+}
+.products li {
+    background-color: #FFFFFF;
+    padding: 10px;
+    border-radius: 8px;
+    margin-top: 8px;
+    margin-bottom: 8px;
+}
+.products h2 {
+    margin-top: 20px;
+    font-size: 16px;
+    font-family: inherit;
+}
+
+.products p {
+    margin-top: 20px;
+    font-size: 16px;
+    font-family: inherit;
+}
+
+@media screen and (max-width: 650px) {
+  
+  .Hide {
     display: none;
   }
+  
+  .products p {
+    padding:0px;
+  }
+
+  .contener .Featured h1 {
+    font-size: 25px;
+  }
+}
